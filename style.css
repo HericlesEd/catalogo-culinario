@@ -1,0 +1,174 @@
+/* Estilos gerais do corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Estilos do cabeçalho */
+header {
+    background: #c84334;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+/* Estilos da área principal do conteúdo */
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+section {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    flex: 1 1 45%;
+    max-width: 500px;
+}
+
+/* Estilos para os títulos das seções */
+section h2 {
+    color: #c84334;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Estilos do carrinho de pedidos */
+.carrinho {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    flex: 1 1 300px;
+    max-width: 350px;
+    position: sticky;
+    top: 20px;
+    align-self: flex-start;
+}
+
+.carrinho h3 {
+    margin-top: 0;
+    color: #555;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+#lista-pedido {
+    list-style: none;
+    padding: 0;
+}
+
+#lista-pedido li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#lista-pedido li:last-child {
+    border-bottom: none;
+}
+
+#finalizar-pedido {
+    width: 100%;
+    padding: 12px;
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+#finalizar-pedido:hover {
+    background-color: #45a049;
+}
+
+/* Estilos para os itens (serão criados pelo JavaScript) */
+.item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.item-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.item-info {
+    flex-grow: 1;
+}
+
+.item-info h4 {
+    margin: 0 0 5px;
+    font-size: 1.2rem;
+    color: #c84334;
+}
+
+.item-info p {
+    margin: 0;
+    color: #666;
+}
+
+.item-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.adicionar-btn {
+    padding: 8px 12px;
+    background: #c84334;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.adicionar-btn:hover {
+    background-color: #b3392f;
+}
+
+/* Responsividade para ecrãs menores */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    section, .carrinho {
+        max-width: 100%;
+    }
+
+    .carrinho {
+        position: static;
+        margin-top: 20px;
+    }
+}
